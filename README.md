@@ -3,8 +3,6 @@
   <img src="assets/console-boot-v5.gif" alt="Daniel / 0x5h4q. Security researcher, pentester and builder." width="100%">
 </picture>
 
-<p align="right"><sub><a href="https://raw.githubusercontent.com/0x5h4q/0x5h4q/main/assets/console-boot-v5.gif">↻ Replay boot animation</a></sub></p>
-
 <p align="center">
   <a href="https://sh4q.lol/"><img alt="Portfolio: case studies" src="assets/portfolio.png" width="31%"></a>
   <a href="https://0x5h4q.github.io/"><img alt="Blog: field notes" src="assets/blog.png" width="31%"></a>
