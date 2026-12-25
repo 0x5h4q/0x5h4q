@@ -1,7 +1,9 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/console-still.png">
-  <img src="assets/console-boot.gif" alt="Daniel [KING] / 0x5h4q. Security researcher, pentester and builder. Nigeria." width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/console-still-v5.png">
+  <img src="assets/console-boot-v5.gif" alt="Daniel / 0x5h4q. Security researcher, pentester and builder." width="100%">
 </picture>
+
+<p align="right"><sub><a href="https://raw.githubusercontent.com/0x5h4q/0x5h4q/main/assets/console-boot-v5.gif">↻ Replay boot animation</a></sub></p>
 
 <p align="center">
   <a href="https://sh4q.lol/"><img alt="Portfolio: case studies" src="assets/portfolio.png" width="31%"></a>
@@ -42,7 +44,7 @@ I've been getting deeper into cloud security and DevSecOps, especially how to ca
 
 ## &gt; Equipped
 
-![Tool inventory: Python, Bash, PowerShell, SQL, JavaScript, Rego, AWS, Terraform, OpenTofu, OPA, Docker, Linux, Git and SQLite](assets/inventory.png)
+![Tool inventory: Python, Bash, PowerShell, JavaScript, Git, Linux, Terraform, OpenTofu, Docker, SQLite, Wireshark and Burp Suite](assets/inventory.png)
 
 **Languages & scripting:** Python, Bash, PowerShell, SQL, JavaScript, Rego  
 **Infrastructure:** AWS, Terraform, OpenTofu, OPA, Docker, Linux, Git, SQLite  
@@ -50,7 +52,7 @@ I've been getting deeper into cloud security and DevSecOps, especially how to ca
 
 ## &gt; Milestones
 
-![Previously ranked #2 in Nigeria on Hack The Box; PJPT, CRTA and CPENT](assets/milestones.png)
+![Hack The Box previous national rank #2](assets/milestones-v5.png)
 
 - Previously ranked **#2 in Nigeria on Hack The Box**.
 - **PJPT · CRTA · CPENT**
@@ -65,4 +67,6 @@ I write about things I build, things I break in authorised labs, and the mistake
 - [My Policy Passed Everything. That Was the Bug.](https://0x5h4q.github.io/cloud%20security/devsecops/my-policy-passed-everything/)
 - [More writeups and research notes](https://0x5h4q.github.io/)
 
-<sub>🇳🇬 Nigeria · n0 pl4c3 l1k3 127.0.0.1 · always learning ヽ(^。^)ノ</sub>
+<sub>n0 pl4c3 l1k3 127.0.0.1 · always learning ヽ(^。^)ノ</sub>
+
+<!-- Toolkit marks: Devicon (https://github.com/devicons/devicon) and Simple Icons (https://github.com/simple-icons/simple-icons). Brand marks belong to their respective owners. -->
